@@ -65,7 +65,12 @@ Resolved a command-not-found error by correcting ls-l to ls -l.
 - Protection of sensitive files
 
 ## Screenshots
-Three screenshots were captured during this lab to document the hands-on exercises and verification results.
+### Screenshot 1 - Original File Permissions
+![Original Permissions](lab04-01-original-permissions.png)
+### Screenshot 2 -Modified File Permissions
+![Modified Permissions](lab04-02-modified-permissions.png)
+### Screenshot 3- File and Group Ownership
+![File Ownership](Lab04-File-Ownership.png)
 
 
 ## Conclusion
